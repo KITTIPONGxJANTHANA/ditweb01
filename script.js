@@ -1,0 +1,3 @@
+function showBeyBey() {
+    alert("BeyBey!");
+}

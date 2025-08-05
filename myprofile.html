@@ -1,33 +1,45 @@
 <!DOCTYPE html>
-
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Profile page of Kittipong" />
+    <meta name="keywords" content="Web Development AI Kittipong Profile" />
+    <meta name="author" content="Kittipong" />
+    <link rel="icon" href="img/icon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
 
-<head>
-   <meta charset="UTF-8" />
-   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-   <meta name="description" content="Profile page of Kittipong" />
-   <meta name="keywords" content="Web Development AI Kittipong Profile" />
-   <meta name="author" content="Kittipong" />
-   <link rel="icon" href="img/icon.png" type="image/x-icon" />
-   <title>KITTIPONG</title>
-</head>
+    <style>
+      hr {
+        width: 50%;
+      }
+    </style>
+    <title>KITTIPONG</title>
+  </head>
 
-<span>
-   <div>
-
-      <img src="img/icon.png" alt="Kittipong">
-   </div>
-
-   <h1>Welcome to Kittipong's Profile</h1>
-</span>
-<div>
-   <p>Hi, I'm Kittipong, a web developer with a passion for creating innovative solutions using AI technologies. I
-      love coding and exploring new ideas in the tech world.</p>
-</div>
-<hr />
-<button>
- CLICK ME
-</button>
-</body>
-
+  <body>
+    <div>
+      <img src="img/icon.png" alt="Kittipong" />
+    </div>
+    <h1 style="text-align: center">KITTIPONG JANTHANT</h1>
+    <span class="wow">Web Developer</span>
+    <hr />
+    <div>
+      <p class="wow">
+        Hi, I'm Kittipong, a web developer with a passion for creating
+        innovative solutions using AI technologies. I love coding and exploring
+        new ideas in the tech world.
+      </p>
+    </div>
+    <hr />
+    <button onclick="showWelcome()">CLICK ME</button>
+    <hr />
+    <button onclick="showBeyBey()">CLICK YOU</button>
+    <script>
+      function showWelcome() {
+        alert("Welcone, Kittipong!");
+      }
+    </script>
+    <script src="script.js"></script>
+  </body>
 </html>
